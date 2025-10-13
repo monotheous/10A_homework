@@ -6,6 +6,10 @@ print(my_list)"""
 #                                                  EXTEND
 """my_list.extend([4,5,6])
 print(my_list)"""
+#                                                     +
+"""number = [6]
+my_list = my_list + number
+print (my_list)"""
 #                                                    +=
 # my_list = my_list + [4,5,6]
 """second_list=[4,5,6]  
@@ -60,3 +64,9 @@ print(dq)"""
 #unpack = *
 """print(*my_list)
 print(*my_list,sep=' | ')"""
+
+#                                           LIST ADD (INTERNAL METHOD)
+"""my_list = my_list.__add__([4])
+print (my_list)"""
+
+#
